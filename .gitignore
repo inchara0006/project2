@@ -11,30 +11,6 @@ env/
 kaggle.json
 .env
 
-# Large downloaded datasets & generated artifacts
-data/raw/*
-!data/raw/.gitkeep
-data/unknown_raw/*
-!data/unknown_raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-data/splits/*
-!data/splits/.gitkeep
-outputs/*
-!outputs/.gitkeep
-data/licenses/import_*.json
-data/licenses/csv_import_*
-!data/licenses/.gitkeep
-models/*.npz
-models/*.joblib
-models/*.json
-models/*.csv
-models/onnx/*.onnx
-!models/.gitkeep
-reports/*.png
-reports/*.json
-!reports/.gitkeep
-
 # IDE / OS
 .vscode/
 .DS_Store

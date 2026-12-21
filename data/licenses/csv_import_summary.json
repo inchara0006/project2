@@ -1,0 +1,11 @@
+{
+  "csv_path": "d:\\players_data_with_all_info.csv",
+  "country": "India",
+  "candidates": 752,
+  "valid_portraits": 752,
+  "status_counts": {
+    "downloaded": 752
+  },
+  "profiles_path": "C:\\Users\\Tanmayi\\.gemini\\antigravity\\scratch\\indian-cricket-face-recognition\\models\\player_profiles.json",
+  "manifest_path": "C:\\Users\\Tanmayi\\.gemini\\antigravity\\scratch\\indian-cricket-face-recognition\\data\\licenses\\csv_import_manifest.csv"
+}
